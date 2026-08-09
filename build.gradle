@@ -90,9 +90,9 @@ dependencies {
     }
 
     // Energized Power dependency
-    modCompileOnly "curse.maven:energized-power-782147:8247675"
+    modCompileOnly "curse.maven:energized-power-782147:8610422"
 
-    modLocalRuntime "curse.maven:energized-power-782147:8247675"
+    modLocalRuntime "curse.maven:energized-power-782147:8610422"
 
     // The Aether
     modCompileOnly "curse.maven:aether-255308:7062820"
@@ -167,7 +167,7 @@ publishing {
 publishMods {
     displayName = "Energized Power - TA - " + "1.21.1" + " - v" + project.mod_version.split("\\+")[0] + " [Fabric]"
     changelog = new File("CHANGELOG.md").exists()?new File("CHANGELOG.md").getText("UTF-8"):""
-    type = BETA //TODO change to STABLE if v3.0.0 is no longer in beta
+    type = STABLE
     file = remapJar.archiveFile
     modLoaders.add("fabric")
 
