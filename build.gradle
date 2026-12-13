@@ -14,6 +14,7 @@ base {
 }
 
 repositories {
+    maven { url "https://maven.jddev0.com/releases" }
     maven { url "https://maven.shedaniel.me" }
     maven { url "https://modmaven.dev" }
     maven { url "https://maven.terraformersmc.com/" }
@@ -90,9 +91,8 @@ dependencies {
     }
 
     // Energized Power dependency
-    modCompileOnly "curse.maven:energized-power-782147:8610422"
-
-    modLocalRuntime "curse.maven:energized-power-782147:8610422"
+    modCompileOnly "me.jddev0.energizedpower:energizedpower-1.21.1-fabric:3.0.13"
+    modLocalRuntime "me.jddev0.energizedpower:energizedpower-1.21.1-fabric:3.0.13"
 
     // The Aether
     modCompileOnly "curse.maven:aether-255308:7062820"
